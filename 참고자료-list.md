@@ -1,5 +1,4 @@
 last update: June 29 by hwijeen
-
 # 참고 자료 list
 
 WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
@@ -8,7 +7,14 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 
 
 
-## 직접 관련
+## Important
+
+- [RotoWire data link](https://github.com/harvardnlp/boxscore-data)
+- [Automatic evaluation code link](https://github.com/ratishsp/data2text-plan-py/blob/master/non_rg_metrics.py)
+
+
+
+## 직접 관련 논문
 
 - [Wiseman et al., Challenges in Data-to-Document Generation, EMNLP 2017](https://arxiv.org/abs/1707.08052)
 
@@ -21,17 +27,17 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
   - [이 논문을 레퍼한 논문들...](<https://scholar.google.co.kr/scholar?cites=8565991613457486578&as_sdt=2005&sciodt=0,5&hl=ko>)
 
 - [Puduppully et al., Data-to-text Generation with Content Selection and Planning, AAAI 2019](https://arxiv.org/abs/1809.00582)
-- RotoWire dataset 사용
+  - RotoWire dataset 사용
   - Generation을 select - planning 두 단계로 나눠서 진행
 
     - Still end-to-end
-- [저자 코드](https://github.com/ratishsp/data2text-plan-py)는 OpenNMT-py에 기반한 것
+  - [저자 코드](https://github.com/ratishsp/data2text-plan-py)는 OpenNMT-py에 기반한 것
 
 - [Pudupully et al., Data-to-text Generation with Entity Modeling, ACL 2019(to appear)](https://arxiv.org/abs/1906.03221)
 
 
 
-## 참고할만
+## 참고할만 논문
 
 ### WikiBio  dataset
 
