@@ -6,14 +6,14 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 ***keywords***: RotoWire dataset, data to text, data to document, concept to document, generating text from structured data,
 
 
-
+  
 ## Important
 
 - [RotoWire data link](https://github.com/harvardnlp/boxscore-data)
 - [Automatic evaluation code link](https://github.com/ratishsp/data2text-plan-py/blob/master/non_rg_metrics.py)
 
 
-
+  
 ## 직접 관련 논문
 
 - [Wiseman et al., Challenges in Data-to-Document Generation, EMNLP 2017](https://arxiv.org/abs/1707.08052)
@@ -36,7 +36,7 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 - [Pudupully et al., Data-to-text Generation with Entity Modeling, ACL 2019(to appear)](https://arxiv.org/abs/1906.03221)
 
 
-
+  
 ## 참고할만 논문
 
 ### WikiBio  dataset
