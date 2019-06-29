@@ -36,7 +36,7 @@ decoder에 hidden state을 이용하여 input의 내용을 맞추는 task를 학
   
 
 ## Experiment
-![result](https://ibb.co/WnNrmpK)
+![result](https://i.ibb.co/XXfnckJ/wiseman-result.png)
 
 - 가장 높은 성능을 낸 건 conditional copy 모델이다.
 
