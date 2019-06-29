@@ -19,7 +19,7 @@ p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z
 $$
 Copy mechanism을 사용해서 단어 $\hat{y}_t$의 생성확률을 모델링한다는 것은 이 단어가 copy를 통해 만들어졌을 확률과 generation을 통해서 만들어졌을 확률을 구해서 더한다는 의미이다.  확률값 $p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)$을 구하는 방법으로는 **joint copy model**과 **conditional copy model**이 있다. 둘 다 decoder의 hidden state을 input으로 확률값을 output으로 하는 함수인데, 계산 과정에 차이가 있다. joint model은 $copy(\hat{y}_t)$와 $gen(\hat{y}_t)$를 구한 뒤 normalization term을 이용해 이를 확률값으로 바꾸는 반면, conditional model은 $p_{copy}({\hat{y}_t})$와 $p_{gen}({\hat{y}_t})$이라는 확률값에 $p(z_t=1), p(z_t=0)$이라는 일종의 weight를 이용해서 sum을 한다.
 
-![copy](copy.jpg)
+![copy](https://ibb.co/tsqSYmY)
 
 - <u>same-sentence 제한</u>
 
@@ -36,7 +36,7 @@ decoder에 hidden state을 이용하여 input의 내용을 맞추는 task를 학
   
 
 ## Experiment
-![result](wiseman_result.PNG)
+![result](https://ibb.co/WnNrmpK)
 
 - 가장 높은 성능을 낸 건 conditional copy 모델이다.
 
