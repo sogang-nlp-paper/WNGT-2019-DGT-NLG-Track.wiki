@@ -14,6 +14,7 @@
 $$  
 p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)  
 $$  
+![f1]
 Copy mechanism을 사용해서 단어 $\hat{y}_t$의 생성확률을 모델링한다는 것은 이 단어가 copy를 통해 만들어졌을 확률과 generation을 통해서 만들어졌을 확률을 구해서 더한다는 의미이다.  확률값 $p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)$을 구하는 방법으로는 **joint copy model**과 **conditional copy model**이 있다. 둘 다 decoder의 hidden state을 input으로 확률값을 output으로 하는 함수인데, 계산 과정에 차이가 있다. joint model은 $copy(\hat{y}_t)$와 $gen(\hat{y}_t)$를 구한 뒤 normalization term을 이용해 이를 확률값으로 바꾸는 반면, conditional model은 $p_{copy}({\hat{y}_t})$와 $p_{gen}({\hat{y}_t})$이라는 확률값에 $p(z_t=1), p(z_t=0)$이라는 일종의 weight를 이용해서 sum을 한다.
 ![copy](https://i.ibb.co/Z8B3cLc/copy.jpg)
 - <u>same-sentence 제한</u>
@@ -31,5 +32,6 @@ decoder에 hidden state을 이용하여 input의 내용을 맞추는 task를 학
   
 ## Issue
 - 학습시 truncated BPTT를 사용한다. Summary 평균 길이가 300이 넘는데, 100을 기준으로 truncate를 한다.
-- OpenNMT-py 코드를 많이 봐야할듯........ㅠ
+- OpenNMT-py 코드를 많이 봐야할듯........ㅠ  
   
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)  
