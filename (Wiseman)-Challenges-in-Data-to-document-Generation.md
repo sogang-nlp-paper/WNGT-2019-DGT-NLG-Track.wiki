@@ -12,7 +12,7 @@
 #### Copy mechanism
 사용된 모델은 기존에 제안된 모듈들 조합해서 만든 것이며 (성능 향상에) 핵심적인 부분은 copy mechanism이다. Copy mechanism은 decoder가 단어를 생성할 때 vocab에 등록된 단어 뿐만아니라 input으로 들어오는 source token도 그대로 가져다 쓸 수 있게 하자는 방법이다. 직관적으로 생각해봐도 Input table에 담긴 내용을 natural language로 만들어내야하는 task에 잘 맞는 기법이다. Table에 있는 record 하나가 (Point, Russel Westbrook, 50)일 때 우리가 copy해오는 대상은 50, 즉 record의 'value'를 가져오는 것이다.  
 $$  
-p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)
+p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)  
 $$  
 Copy mechanism을 사용해서 단어 $\hat{y}_t$의 생성확률을 모델링한다는 것은 이 단어가 copy를 통해 만들어졌을 확률과 generation을 통해서 만들어졌을 확률을 구해서 더한다는 의미이다.  확률값 $p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)$을 구하는 방법으로는 **joint copy model**과 **conditional copy model**이 있다. 둘 다 decoder의 hidden state을 input으로 확률값을 output으로 하는 함수인데, 계산 과정에 차이가 있다. joint model은 $copy(\hat{y}_t)$와 $gen(\hat{y}_t)$를 구한 뒤 normalization term을 이용해 이를 확률값으로 바꾸는 반면, conditional model은 $p_{copy}({\hat{y}_t})$와 $p_{gen}({\hat{y}_t})$이라는 확률값에 $p(z_t=1), p(z_t=0)$이라는 일종의 weight를 이용해서 sum을 한다.
 ![copy](https://i.ibb.co/Z8B3cLc/copy.jpg)
