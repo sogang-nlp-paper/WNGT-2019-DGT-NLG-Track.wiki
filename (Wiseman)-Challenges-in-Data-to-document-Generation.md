@@ -34,4 +34,4 @@ decoder에 hidden state을 이용하여 input의 내용을 맞추는 task를 학
 - 학습시 truncated BPTT를 사용한다. Summary 평균 길이가 300이 넘는데, 100을 기준으로 truncate를 한다.
 - OpenNMT-py 코드를 많이 봐야할듯........ㅠ  
   
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)  
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=p(\hat{y}_t | \hat{y}_{1:t-1}, s) = \sum_{z\in\left\{0, 1\right\}}p(\hat{y}_t, z_t=z|\hat{y}_{1:t-1}, s)  
