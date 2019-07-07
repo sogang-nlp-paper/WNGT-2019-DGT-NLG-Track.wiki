@@ -7,6 +7,8 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 ## Important sources
 
 - [RotoWire data link](https://github.com/harvardnlp/boxscore-data)
+    - OpenNMT에 맞게 formatting된 data [link](https://drive.google.com/drive/folders/1GvFBVvOa2YPy_X9aJ6KYLoz_CnqZN796)
+
 - [Automatic evaluation code link](https://github.com/ratishsp/data2text-plan-py/blob/master/non_rg_metrics.py)
   
 
