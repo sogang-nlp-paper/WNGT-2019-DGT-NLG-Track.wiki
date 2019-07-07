@@ -15,22 +15,18 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 
   
 ## 직접 관련 논문
+Rotowire dataset 사용해서 동일한 task 푸는 논문들
 
 - [Wiseman et al., Challenges in Data-to-Document Generation, EMNLP 2017](https://arxiv.org/abs/1707.08052)
-
   - RotoWire dataset 배포 / Copy mechanism기반 baseline model / evaluation 방법 제안
   - [저자 코드](https://github.com/harvardnlp/data2text)는 OpenNMT-lua
   - [이 논문을 레퍼한 논문들...](<https://scholar.google.co.kr/scholar?cites=8565991613457486578&as_sdt=2005&sciodt=0,5&hl=ko>)
 
 - [Puduppully et al., Data-to-text Generation with Content Selection and Planning, AAAI 2019](https://arxiv.org/abs/1809.00582)
-  - RotoWire dataset 사용
-  - Generation을 select - planning 두 단계로 나눠서 진행
-
-    - Still end-to-end
+  - Generation을 select - planning 두 단계로 나눠서 진행(still end-to-end)
   - [저자 코드](https://github.com/ratishsp/data2text-plan-py)는 OpenNMT-py에 기반한 것
 
 - [Pudupully et al., Data-to-text Generation with Entity Modeling, ACL 2019(to appear)](https://arxiv.org/abs/1906.03221)
-
 
   
 ## 참고할만 논문
@@ -63,9 +59,7 @@ Table to text라는 점에서 비슷. 차이점은 input이 table of text라는 
 - <u>고영중 교수님이 말씀하신 robot journalism</u>
 
   - 서울대학교 이준환 교수님, [로봇 저널리즘 관련 강연](<https://www.youtube.com/watch?v=xsRk090BQGM>)
-
-    - key event detection(19:42) - 경기 통계에서 필요한 것 뽑아내기 위해
-
-    - 가중치(28:00) - home 혹은 away기준으로 기사를 작성하기 위해서?
+  - key event detection(19:42) - 경기 통계에서 필요한 것 뽑아내기 위해
+  - 가중치(28:00) - home 혹은 away기준으로 기사를 작성하기 위해서?
 
       
