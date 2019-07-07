@@ -49,23 +49,17 @@ Table to text라는 점에서 비슷. 차이점은 input이 table of text라는 
 
 - [Liu et al.,  Table-to-text Generation by Structure-aware Seq2seq Learning, AAAI 2018](https://arxiv.org/abs/1711.09724)
 
-  - WikiBio dataset
-
 - [Bao et al., Table-to-text: Describing Table Region with Natural Language, AAAI 2018](<https://arxiv.org/abs/1805.11234>)
 
-  - WikiBio dataset
-
 - [Nema et al., Generating Descriptions from Structured Data Using a Bifocal Attention Mechanism and Gated Orthogonalization, NAACL 2018](<https://www.aclweb.org/anthology/N18-1139>)
-
-  - WikiBio dataset
+  
+### 기타
 
 - [Gehrmann et al., End-to-End Content and Plan Selection for Data-to-Text Generation, INLG 2018](https://www.aclweb.org/anthology/W18-6505)
-
   - INLG는 ACL anthology에 archive되는 학회이긴 함 듣보 아님
   - E2E NLG라는 dataset
   - Puduppully et al.과 비슷하게 단계를 나누어서 generation하는듯?
-  
-### 기타
+
 - [Zhang et al., Pretraining-Based Natural Language Generation for Text Summarization, arXiv 2019](https://arxiv.org/abs/1902.09243)
     - BERT를 generation task에 사용하는 논문
     - 아직 arXiv 논문임..
