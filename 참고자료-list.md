@@ -18,12 +18,8 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 
 - [Wiseman et al., Challenges in Data-to-Document Generation, EMNLP 2017](https://arxiv.org/abs/1707.08052)
 
-  - RotoWire dataset 처음으로 만듦
-  - Baseline model: Seq2Seq, Seq2Seq with **copy mechanism**
-  - Evaluation 방법 제안
+  - RotoWire dataset 배포 / Copy mechanism기반 baseline model / evaluation 방법 제안
   - [저자 코드](https://github.com/harvardnlp/data2text)는 OpenNMT-lua
-    - OpenNMT-py로 따라할 수 있을듯?
-
   - [이 논문을 레퍼한 논문들...](<https://scholar.google.co.kr/scholar?cites=8565991613457486578&as_sdt=2005&sciodt=0,5&hl=ko>)
 
 - [Puduppully et al., Data-to-text Generation with Content Selection and Planning, AAAI 2019](https://arxiv.org/abs/1809.00582)
