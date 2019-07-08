@@ -24,11 +24,11 @@ entity representation을 구하고, decoder시 dynamically update 한다.
 
 ### Hierarchical Attention
 
-![bb](C:\Users\user\Pictures\bb.png)
+![bb](https://i.imgur.com/Pftnq0X.png)
 
 각 record에 대해 2차원 표현인 g matrix와 entity memory의 u 벡터들에 대해 hierarchical attention을 구하여 최종적으로 q 벡터를 구하고 이를 이용해 생성할 단어를 예측한다.
 
-![cc](C:\Users\user\Pictures\cc.png)
+![cc](https://i.imgur.com/TYRBx1d.png)
 
 ## Experiment
 
