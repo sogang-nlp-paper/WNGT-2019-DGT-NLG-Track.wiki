@@ -15,5 +15,13 @@
 * merged vocab size: 10147.
 ```
 
+## Peek
+src는 602개의 record로 이루어져 있고 각 record는 아래와 같은 형식. 구분자(￨: U+FFE8)는 |(pipe)랑 다름에 유의.  
+Wiseman et al., 2017 notation에 따르면 `r.e`: Carmelo_Anthony, `r.t`: START_POSITION, `r.m`: F, `'home-away' indicator`: HOME.  
+OpenNMT에 따르면 `src_feat_0`: Carmelo_Anthony, `src_feat_1`: START POSITION, `src_feat_2`: HOME.  
+```
+F￨Carmelo_Anthony￨START_POSITION￨HOME
+```
+
 ## EDA
 간단한 EDA [notebook link](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/blob/master/eda.ipynb)
