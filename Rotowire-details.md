@@ -22,6 +22,14 @@ OpenNMT에 따르면 `src_feat_0`: Carmelo_Anthony, `src_feat_1`: START POSITION
 ```
 F￨Carmelo_Anthony￨START_POSITION￨HOME
 ```
+gdrive link를 통해 받은 데이터는 한 경기당 602개(572 + 30)의 records로 이루어져있음.  
+- 선수 26명 x 22개의 항목 = 572  
+  - raw data엔 24개의 항목이 있지만 이중에 'PLAYER_NAME'과 'TEAM_CITY'가 빠져있음
+    - 'PLAYER_NAME'은 'FIRST_NAME', 'LAST_NAME'에 담겨있어서 괜춘
+    - 'TEAM_CITY'는 각 record마다 home / away indicator가 있어서 괜춘하긴한데, _**home team이름이 뭔지 알 수 있나??**_
+
+- 팀 2개 x 15개의 항목 = 30  
+
 
 ## EDA
 간단한 EDA [notebook link](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/blob/master/eda.ipynb)
