@@ -11,7 +11,7 @@ BERT, XLNet 같은 pretrained language representation 모델을 어떻게 적용
 ### Why transformer?
 - rotowire summary는 어느 정도의 형식(template)이 있음 (경기 결과, 선수들 스탯 등..)
 - multi-head attention을 통해 template(?)을 학습하는 효과를 기대..ㅎ
-<img src="https://i.imgur.com/jk5FZb8.png" width="400">
+<img src="https://i.imgur.com/XvWgUjz.png" width="800">
 
 
 Summary가 평균 8~10문장으로 이루어져 있고, 각 문장에서 집중하는 파트가 다르다. Multi-head attention에서 각 head가 다른 부분에 attention할 것으로 기대. (Encoder에서 positional encoding이 필요없을 듯)
