@@ -6,6 +6,7 @@
 ### 아이디어
 - [아뱅🌟](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/%EC%95%84%EB%B1%85(%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EB%B1%85%ED%81%AC))
 - [How to use BERT/GPT/...](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/How-to-use-BERT-GPT-...)
+- [Transformer based](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/Transformer-based-Encoder-Decoder)
 
 ### 논문 정리
 * [Wiseman et al., 2017](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/(Wiseman)-Challenges-in-Data-to-document-Generation)
