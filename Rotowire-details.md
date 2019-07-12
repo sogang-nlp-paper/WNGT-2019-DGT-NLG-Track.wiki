@@ -34,4 +34,4 @@ gdrive link를 통해 받은 데이터는 한 경기당 602개(572 + 30)의 *rec
 
 
 ## EDA
-간단한 EDA [notebook link](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/blob/master/eda.ipynb)
+간단한 EDA [notebook link](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/blob/master/eda.ipynb), [jupyter notebook on server(비번:안휘진)](http://163.239.199.230:8888)
