@@ -5,7 +5,7 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
 
   
 ## Important sources
-- [Automatic evaluation code link](https://github.com/ratishsp/data2text-plan-py/blob/master/non_rg_metrics.py)
+- [Automatic evaluation code link](https://github.com/harvardnlp/data2text#evaluating-generated-summaries)
   
 
   
