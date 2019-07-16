@@ -35,6 +35,16 @@ sudo apt-get --purge remove cuda-toolkit-10-1
 suro rm -rf /usr/local/cuda-10.1 
 ```
 
+또 다른 에러는 아래와 같았는데, gcc 버전 문제였다. [Github issue](https://github.com/torch/distro/issues/219#issuecomment-312391202) 조언을 따라하니 해결 됐다
+```bash
+jopts=$(getconf _NPROCESSORS_CONF) # 오류 메시지 중 일부
+
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install gcc-4.9 g++-4.9
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
+```
+
 ### cutorch설치
 luarocks를 통해 cutorch 패키지를 설치하려니 아래와 같은 오류가 났다
 ```bash
