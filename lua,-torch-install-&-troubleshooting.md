@@ -35,7 +35,9 @@ sudo apt-get --purge remove cuda-toolkit-10-1
 suro rm -rf /usr/local/cuda-10.1 
 ```
 
-또 다른 에러는 아래와 같았는데, gcc 버전 문제였다. [Github issue](https://github.com/torch/distro/issues/219#issuecomment-312391202) 조언을 따라 gcc version을 4.9로 바꿔줬다.
+---
+(여기서부터 로컬은 포기하고 Docker로 넘어옴)
+에러는 아래와 같았는데, gcc 버전 문제였다. [Github issue](https://github.com/torch/distro/issues/219#issuecomment-312391202) 조언을 따라 gcc version을 4.9로 바꿔줬다.
 ```bash
 jopts=$(getconf _NPROCESSORS_CONF) # 오류 메시지 중 일부
 
