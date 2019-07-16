@@ -44,7 +44,7 @@ sudo apt-get update
 sudo apt-get install gcc-4.9 g++-4.9
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
 ```
-그러나 gcc4.9버전을 바꿔주니 gfortran과 버전이 달라져서 오류가 난다
+그러나 gcc4.9버전을 바꿔주니 에러. [검색](https://github.com/xianyi/OpenBLAS/issues/1020#issuecomment-262715104)해보니 gfortran과 버전이 달라져서 오류가 난단다
 ```bash
 /usr/bin/ld: cannot find -lgfortran
 collect2: error: ld returned 1 exit status
