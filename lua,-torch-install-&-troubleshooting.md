@@ -59,12 +59,15 @@ Error. OpenBLAS could not be compiled
 ```
 
 그래서 gfortran-4.9 설치해주고 uptate-alternatives 사용해서 기본 gfortran으로 잡아주기
-```
+```bash
 sudo apt-get update
 sudo apt-get install gfortran-4.9
 sudo update-alternatives --install /usr/bin/gfortran gfortran /usr/bin/gfortran-4.9
 ```
-
+[여기](https://github.com/torch/cutorch/issues/797#issuecomment-324219217)에 나온 에러도 꼭 잡아주자
+```bash
+export TORCH_NVCC_FLAGS="-D__CUDA_NO_HALF_OPERATORS__"
+```
 
 ### cutorch설치
 luarocks를 통해 cutorch 패키지를 설치하려니 아래와 같은 오류가 났다
