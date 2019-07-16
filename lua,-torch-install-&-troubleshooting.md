@@ -35,7 +35,7 @@ sudo apt-get --purge remove cuda-toolkit-10-1
 suro rm -rf /usr/local/cuda-10.1 
 ```
 
-또 다른 에러는 아래와 같았는데, gcc 버전 문제였다. [Github issue](https://github.com/torch/distro/issues/219#issuecomment-312391202) 조언을 따라하니 해결 됐다
+또 다른 에러는 아래와 같았는데, gcc 버전 문제였다. [Github issue](https://github.com/torch/distro/issues/219#issuecomment-312391202) 조언을 따라 gcc version을 4.9로 바꿔줬다.
 ```bash
 jopts=$(getconf _NPROCESSORS_CONF) # 오류 메시지 중 일부
 
@@ -44,6 +44,25 @@ sudo apt-get update
 sudo apt-get install gcc-4.9 g++-4.9
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
 ```
+그러나 gcc4.9버전을 바꿔주니 gfortran과 버전이 달라져서 오류가 난다
+```bash
+/usr/bin/ld: cannot find -lgfortran
+collect2: error: ld returned 1 exit status
+Makefile:157: recipe for target '../libopenblas_haswellp-r0.3.7.dev.so' failed
+make[1]: Leaving directory '/tmp/tmp.KmVvu8PjfI/OpenBLAS/exports'
+make[1]: *** [../libopenblas_haswellp-r0.3.7.dev.so] Error 1
+make: *** [shared] Error 2
+Makefile:101: recipe for target 'shared' failed
+Error. OpenBLAS could not be compiled
+```
+
+그래서 gfortran-4.9 설치해주고 uptate-alternatives 사용해서 기본 gfortran으로 잡아주기
+```
+sudo apt-get update
+sudo apt-get install gfortran-4.9
+sudo update-alternatives --install /usr/bin/gfortran gfortran /usr/bin/gfortran-4.9
+```
+
 
 ### cutorch설치
 luarocks를 통해 cutorch 패키지를 설치하려니 아래와 같은 오류가 났다
