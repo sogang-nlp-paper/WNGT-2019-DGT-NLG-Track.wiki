@@ -64,12 +64,12 @@ sudo apt-get update
 sudo apt-get install gfortran-4.9
 sudo update-alternatives --install /usr/bin/gfortran gfortran /usr/bin/gfortran-4.9
 ```
-[여기](https://github.com/torch/cutorch/issues/797#issuecomment-324219217)에 나온 에러도 꼭 잡아주자
+[여기](https://github.com/torch/cutorch/issues/797#issuecomment-324219217)에 나온 cutorh 관련 에러도 꼭 잡아주자
 ```bash
 export TORCH_NVCC_FLAGS="-D__CUDA_NO_HALF_OPERATORS__"
 ```
 
-### cutorch설치
+### cutorch만 따로 설치시도
 luarocks를 통해 cutorch 패키지를 설치하려니 아래와 같은 오류가 났다
 ```bash
 luarocks install cutorch # 설치
