@@ -18,4 +18,6 @@
 ### 데이터셋
 * [RotoWire details](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/Rotowire-details)
 
+### 성능정리
+* [SOTAs]()
 ***
