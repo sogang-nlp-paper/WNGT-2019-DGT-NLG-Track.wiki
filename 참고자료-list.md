@@ -4,10 +4,6 @@ WNGT 2019 DGT task 관련 논문, 코드, 기타 자료 정리
   
 
   
-## Important sources
-- [Automatic evaluation code link](https://github.com/harvardnlp/data2text#evaluating-generated-summaries)
-  
-
   
 ## 직접 관련 논문
 Rotowire dataset 사용해서 동일한 task 푸는 논문들
