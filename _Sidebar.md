@@ -19,5 +19,5 @@
 * [RotoWire details](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/Rotowire-details)
 
 ### 성능정리
-* [SOTAs](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/SOTAs)
+* [실험 & SOTA](https://docs.google.com/spreadsheets/d/17jWsta-afTLszdiOy7LlUDJGEp54Ta2ln4E6-ez7Ry8/edit#gid=0)
 ***
