@@ -1,6 +1,8 @@
 ## Download
 - [RotoWire data link](https://github.com/harvardnlp/boxscore-data)
   - OpenNMT에 맞게 formatting된 data [gdrive link](https://drive.google.com/drive/folders/1GvFBVvOa2YPy_X9aJ6KYLoz_CnqZN796)
+- [Tokenizer link](https://github.com/neulab/DGT) 
+  - Rotowire dataset 만들 때 사용된 tokenizer
 
 ## Size
 ![rotowire size](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/blob/master/datastat.png?raw=true)
